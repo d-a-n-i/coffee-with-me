@@ -370,6 +370,10 @@ R = {
  "דקלה תודה רבה על סיור משפחתי מרתק. תודה על הארגון והיוזמה — מפגש משפחתי מהנה.":
    "Dikla, thank you so much for a fascinating family tour. Thank you for the organization and the initiative. A lovely family gathering.",
  "סיור משפחתי": "Family tour",
+ "דקלה המהממת, תודה על סיור מקצועי חווייתי ומהמם ותודה שגילית לנו מקומות חדשים ונפלאים של קפה. אין ספק שנחזור אליהם 😘":
+   "Amazing Dikla, thank you for a professional, experiential and amazing tour, and thank you for showing us new and wonderful coffee places. No doubt we'll come back to them 😘",
+ "אחרי הסיור": "After the tour",
+ "הודעת תודה על סיור מקצועי וחווייתי, עם תמונות מהסיור": "A thank-you message about a professional, experiential tour, with photos from the tour",
  "תודה רבה על הסיור המעשיר בידע ובטעמים. חשיפה נהדרת לעומק העולם של תרבות הקפה מתוך רחובות יפו הקסומים.":
    "Thank you for a tour rich in knowledge and flavors. A great introduction to the depth of coffee culture, from the magical streets of Jaffa.",
  "ההודעות המקוריות, כפי שהגיעו בוואטסאפ:": "The original messages, as they arrived on WhatsApp (in Hebrew):",
