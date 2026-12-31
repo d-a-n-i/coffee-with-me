@@ -65,7 +65,7 @@ LD = {
       ],
       "logo": "https://diklacoffeeguide.com/assets/icon-512.png",
       "description": "A guided coffee tour of about three hours in Tel Aviv and Jaffa led by Dikla Danino, a coffee-culture writer and content creator. Coffee and pastry tastings and the stories of the people, the roasting and the culture behind the cup. Suitable for couples, families, friends and team outings.",
-      "slogan": "Not just another food tour",
+      "slogan": "Not just another culinary tour",
       "priceRange": "₪₪",
       "currenciesAccepted": "ILS",
       "address": {
@@ -187,7 +187,7 @@ LD["@graph"].append({
 TITLE = "Coffee Tour in Tel Aviv and Jaffa with Dikla Danino | Coffee With Me"
 DESC = ("A guided coffee tour of about three hours in Tel Aviv and Jaffa with Dikla Danino: coffee and pastry "
         "tastings and the stories behind each cup. Great for couples, families, friends and teams. WhatsApp: 052-357-3404")
-OGD = ("Not just another food tour: a journey through coffee, its flavors, aromas and stories, all in one guided tour with Dikla Danino. Tel Aviv and Jaffa.")
+OGD = ("Not just another culinary tour: a journey through coffee, its flavors, aromas and stories, all in one guided tour with Dikla Danino. Tel Aviv and Jaffa.")
 
 new_head = f"""<!DOCTYPE html>
 <html lang="en" dir="ltr">
@@ -293,7 +293,7 @@ R = {
  "מה אומרים אחרי הסיור": "What people say after the tour",
  "איך מזמינים": "How to book",
  "סיורי קפה · תל אביב ויפו": "Coffee tours · Tel Aviv &amp; Jaffa",
- "סיור הקפה של דיקלה — זה לא עוד סיור קולינרי": "Dikla's coffee tour. Not just another food tour.",
+ "סיור הקפה של דיקלה — זה לא עוד סיור קולינרי": "Dikla's coffee tour. Not just another culinary tour.",
  "זה מסע קפה בין הטעמים, הריחות והסיפורים — הכל בסיור אחד חוויתי.": "A journey through coffee: the flavors, the aromas and the stories, all in one guided tour.",
  "להזמנה בוואטסאפ": "Book on WhatsApp",
  "כ־3 שעות": "About 3 hours",
