@@ -1582,3 +1582,30 @@ h3 {
     transform: none;
   }
 }
+
+/* ---------- Language switch ---------- */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0.35rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.55);
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+  color: var(--ink-soft);
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.lang-switch:hover {
+  color: var(--espresso);
+  border-color: var(--caramel);
+}
+
+.sheet-lang-link {
+  margin-top: 0.9rem;
+  width: 100%;
+}
